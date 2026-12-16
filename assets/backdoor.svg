@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 246" role="img" aria-label="Z points to X and Y; X points to Y">
+<title>Baseline confounding and the direct causal path</title>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#364e77"/></marker></defs><rect width="540" height="246" fill="#edf3ff" rx="16"/>
+<g fill="none" stroke="#364e77" stroke-width="3" marker-end="url(#p)"><path d="M226 78 L142 152"/><path d="M314 78 L398 152"/><path d="M179 181 L357 181"/></g>
+<g fill="#fff" stroke="#364e77" stroke-width="2"><rect x="195" y="30" width="150" height="49" rx="12"/><rect x="49" y="157" width="128" height="49" rx="12"/><rect x="363" y="157" width="128" height="49" rx="12"/></g>
+<g text-anchor="middle" fill="#203659" font-family="system-ui,sans-serif" font-size="18"><text x="270" y="60">Baseline Z</text><text x="113" y="187">Choice X</text><text x="427" y="187">Outcome Y</text></g></svg>

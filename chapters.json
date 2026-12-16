@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Probabilities, graph structure, and causal mechanisms",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Causal discovery from observable patterns",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Identifying effects of actions",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Acting once, acting in sequence, and isolating pathways",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. What structural equations tell us beyond fit",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Reversed associations and the adjustment decision",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Counterfactuals from mechanisms",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. What experiments with incomplete uptake can tell us",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Probabilities for claims about causation",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Explaining what happened in the observed case",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "Epilogue: From data to questions about causes",
+    "file": "docs/app-a.md"
+  }
+]
